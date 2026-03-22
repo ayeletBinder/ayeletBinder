@@ -107,16 +107,3 @@ English – High Level
 🔗 [https://github.com/ayeletBinder](https://github.com/ayeletBinder)
 🔗 [https://www.linkedin.com/in/ayelet-binder-580ba737b](https://www.linkedin.com/in/ayelet-binder-580ba737b)
 
----
-
-## 📌 מה לעשות עכשיו
-
-1. להיכנס ל־README.md
-2. Edit ✏️
-3. למחוק הכל
-4. להדביק את זה
-5. Commit ✅
-
----
-
-אם תרצי אחרי זה — אני יכול להביא לך גרסה **עוד יותר “וואו” עם אנימציות ואייקונים כמו בפרופילים מטורפים** 😎
