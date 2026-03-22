@@ -79,13 +79,6 @@ Access database
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ayeletBinder\&show_icons=true\&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayeletBinder\&layout=compact\&theme=radical)
-
----
 
 ## 🎓 Education
 
