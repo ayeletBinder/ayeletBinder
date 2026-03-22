@@ -89,8 +89,9 @@ Access database
 
 ## 🎓 Education
 
-Software Engineer (GPA: 97)
-Kama Tech – Ultra Code Program
+Completed studies for a Software Engineer Certificate at "Mahat" (GPA: 97). In addition, 
+participated in the Kama Tech’s “Ultra Code” program, which included various advanced 
+courses. 
 
 ---
 
